@@ -1,16 +1,72 @@
-## Hi there 👋
+Hi, I'm Hamza Haleem 👋
 
-<!--
-**hamxa0061/Hamxa0061** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Student | Aspiring DevOps Engineer | React Native Developer
 
-Here are some ideas to get you started:
+📍 Lahore, Pakistan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student at The University of Lahore, passionate about DevOps, mobile application development, and cloud technologies.
+
+- 🎓 Currently pursuing BS Computer Science (7th Semester)
+- 🚀 Interested in DevOps, CI/CD, and Cloud Computing
+- 📱 Working with React Native and Expo
+- 🌐 Exploring Next.js and modern web development
+- ⚙️ Learning automation with GitHub Actions
+- 🤝 Interested in remote opportunities and collaborative projects
+
+🛠️ Technical Skills
+
+Languages
+
+- JavaScript
+- TypeScript
+
+Frameworks
+
+- React.js
+- React Native
+- Next.js
+
+DevOps & Tools
+
+- Git
+- GitHub
+- GitHub Actions
+- Expo
+- EAS
+
+Backend & Database
+
+- Supabase
+- Firebase
+
+💻 Featured Projects
+
+Sports Training Mobile App
+
+- React Native
+- Expo
+- OTA Updates
+
+Next.js Portfolio Website
+
+- Next.js
+- React.js
+- Supabase
+
+🎯 Career Goals
+
+- Become a skilled DevOps Engineer.
+- Improve CI/CD automation skills.
+- Learn cloud technologies.
+- Contribute to open-source projects.
+- Work with international development teams.
+
+📫 Connect With Me
+
+- GitHub: https://github.com/hamxa0061
+- LinkedIn: https://linkedin.com/in/hamza-haleem-b90572335
+- Email: hamxa0061@gmail.com
+
+---
+
+⭐ Always learning, building, and improving! 
